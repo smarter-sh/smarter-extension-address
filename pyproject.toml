@@ -1,6 +1,6 @@
 [project]
 name = "smarter-extension-address"
-version = "0.0.0"
+version = "0.1.0"
 description = "Checks a postal address with Google's Address Validation API, as an Interview field's validator."
 authors = [{ name = "The Smarter Project" }]
 license = "AGPL-3.0"

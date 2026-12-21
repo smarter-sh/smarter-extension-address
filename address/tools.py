@@ -18,7 +18,7 @@ PART_NAMES = {
     "administrative_area_level_1": "state or province",
     "country": "country",
 }
-"""The words that a person reads for Google's types of address parts. Any other type is shown with spaces."""
+"""The words that a person reads for Google's common types of address parts, where its own names are cryptic."""
 
 
 def postal_address_of(arguments: CheckAddressArguments) -> dict[str, JsonValue]:

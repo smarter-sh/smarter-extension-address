@@ -1,0 +1,44 @@
+[project]
+name = "smarter-extension-address"
+version = "0.0.0"
+description = "Checks a postal address with Google's Address Validation API, as an Interview field's validator."
+authors = [{ name = "The Smarter Project" }]
+license = "AGPL-3.0"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.31",
+]
+
+[project.urls]
+Homepage = "https://github.com/smarter-sh/smarter-extension-address"
+
+[tool.smarter]
+slug = "address"
+package = "address"
+display-name = "Address"
+requires-smarter = ">=0.27"
+tools = ["address.tools:CheckAddress"]
+timeout = 30
+
+[[tool.smarter.settings]]
+name = "google_maps_api_key"
+type = "secret"
+required = true
+description = "A Google Maps Platform API key with the Address Validation API enabled."
+
+[[tool.smarter.settings]]
+name = "api_url"
+type = "url"
+default = "https://addressvalidation.googleapis.com/v1:validateAddress"
+description = "Google's Address Validation api."
+
+# Smarter's code style. Smarter reads only [project] and [tool.smarter], and ignores these.
+[tool.black]
+line-length = 120
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 120
+known_third_party = ["smarter"]
+known_first_party = ["address"]

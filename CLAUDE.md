@@ -12,7 +12,7 @@ Google standardized it, `invalid` with a reason, or `suggestions` with Google's 
 
 A Smarter Extension is a Python package that a Smarter platform installs from the signed registry
 (smarter-sh/extensions-registry) and runs inside itself. Its tools subclass
-`smarter.apps.llmtool.extension.SmarterExtensionTool`, so the tests run against a checkout of
+`smarter.apps.backoffice.llmtool.extension.SmarterExtensionTool`, so the tests run against a checkout of
 smarter-sh/smarter: the sibling `../smarter` and its `smarter-api` container.
 
 This repository was generated from smarter-sh/smarter-extension-cookiecutter. Detailed know-how

@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import patch
 
 from pydantic import SecretStr
-from smarter.apps.llmtool.extension.testing import call_tool, tool_context
+from smarter.apps.backoffice.llmtool.extension.testing import call_tool, tool_context
 
 from address.services import ServiceError
 from address.tools import CheckAddress, names_of, parts_of

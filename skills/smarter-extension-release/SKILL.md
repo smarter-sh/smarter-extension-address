@@ -91,7 +91,7 @@ A released version is never changed. To fix one, release another.
 extension: in an official extension, change the template and all of them (see
 `smarter-extension-development`). `package.py` must stay standard-library only and reproducible,
 and include the same files as `manage.py package_extension` in
-`../smarter/smarter/smarter/apps/llmtool/extension/archive.py`. Check a change locally without
+`../smarter/smarter/smarter/apps/backoffice/llmtool/extension/archive.py`. Check a change locally without
 releasing:
 
 ```bash

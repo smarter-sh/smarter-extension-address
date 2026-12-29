@@ -1,6 +1,6 @@
 ---
 name: smarter-extension-development
-description: Start here for any change to a Smarter Extension repository (smarter-extension-<slug>, e.g. smarter-extension-weather, -calculator or -date-calculator) - its tools, their arguments and result models, the services they call, the settings and dependencies in pyproject.toml, the package docstring that is its documentation, its tests, workflows or release scripts. Gives the rules, the tool protocol, the layout, the files kept identical across the official extensions, and which narrower skill to load. Not for the platform's extension framework itself (smarter.apps.llmtool.extension in smarter-sh/smarter).
+description: Start here for any change to a Smarter Extension repository (smarter-extension-<slug>, e.g. smarter-extension-weather, -calculator or -date-calculator) - its tools, their arguments and result models, the services they call, the settings and dependencies in pyproject.toml, the package docstring that is its documentation, its tests, workflows or release scripts. Gives the rules, the tool protocol, the layout, the files kept identical across the official extensions, and which narrower skill to load. Not for the platform's extension framework itself (smarter.apps.backoffice.llmtool.extension in smarter-sh/smarter).
 ---
 
 # Smarter Extension Development
@@ -58,7 +58,7 @@ first.
 
 ## The tool protocol
 
-A tool subclasses `smarter.apps.llmtool.extension.SmarterExtensionTool` and declares:
+A tool subclasses `smarter.apps.backoffice.llmtool.extension.SmarterExtensionTool` and declares:
 
 - `name`: unique within the extension, letters, digits and underscores, at most 48 characters.
 - `arguments_model`: a Pydantic model. Its JSON Schema is what the LLM is told the tool accepts,
@@ -90,7 +90,7 @@ The full protocol and the developer guide are in the Smarter repository:
 `../smarter/docs/source/smarter-framework/extensions/` (`developer-guide.rst`, `testing.rst`,
 `pyproject-reference.rst`, `lifecycle.rst`, `publishing.rst`), published at
 https://docs.smarter.sh/en/latest/smarter-framework/smarter-extensions.html. The protocol's code is
-`../smarter/smarter/smarter/apps/llmtool/extension/protocol.py`.
+`../smarter/smarter/smarter/apps/backoffice/llmtool/extension/protocol.py`.
 
 ## Pattern first
 

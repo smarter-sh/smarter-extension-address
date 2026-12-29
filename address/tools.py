@@ -1,7 +1,7 @@
 """The Address extension's tools."""
 
 from pydantic import JsonValue
-from smarter.apps.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
+from smarter.apps.backoffice.llmtool.extension import ExtensionContext, ExtensionToolError, SmarterExtensionTool
 
 from .models import AddressParts, CheckAddressArguments, CheckAddressResult
 from .services import ServiceError, validate_address

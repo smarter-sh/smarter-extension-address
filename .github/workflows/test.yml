@@ -1,6 +1,6 @@
 # Run the extension's tests, with coverage, against a source checkout of Smarter, and upload the
 # coverage report to Codecov. The tests call the tools directly, with the helpers in
-# smarter.apps.llmtool.extension.testing, so they need Smarter's code and libraries, but not its
+# smarter.apps.backoffice.llmtool.extension.testing, so they need Smarter's code and libraries, but not its
 # database, Redis or Django setup.
 #
 # SMARTER_REF is the branch or tag of smarter-sh/smarter whose code the tests run against: main,

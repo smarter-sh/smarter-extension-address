@@ -16,7 +16,7 @@ Homepage = "https://github.com/smarter-sh/smarter-extension-address"
 slug = "address"
 package = "address"
 display-name = "Address"
-requires-smarter = ">=0.27"
+requires-smarter = ">=1.12"
 tools = ["address.tools:CheckAddress"]
 timeout = 30
 

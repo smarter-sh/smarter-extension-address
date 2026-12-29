@@ -7,7 +7,7 @@ description: Use when writing, fixing or running the tests of a Smarter Extensio
 
 The tests live in `tests/test_tools.py`. They call the tools directly, without installing the
 extension, without a database and without an LLM. They import Smarter
-(`smarter.apps.llmtool.extension`), so they run where Smarter's code and libraries are: the
+(`smarter.apps.backoffice.llmtool.extension`), so they run where Smarter's code and libraries are: the
 `smarter-api` development container of the sibling checkout `../smarter`, or CI.
 
 ## Run them
@@ -50,7 +50,7 @@ tests.
 
 ## Write them
 
-`smarter.apps.llmtool.extension.testing` has two helpers:
+`smarter.apps.backoffice.llmtool.extension.testing` has two helpers:
 
 - `tool_context(slug, **settings)` builds a call's context with the settings the tool reads, e.g.
   `tool_context("weather", google_maps_api_key=SecretStr("test-key"), weather_api_url=API_URL)`.
